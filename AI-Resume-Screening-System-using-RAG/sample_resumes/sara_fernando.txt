@@ -1,0 +1,5 @@
+Sara Fernando
+Data Analyst
+Skills: Python, Pandas, NumPy, SQL, Power BI, Excel, Data Visualization, Statistics, Scikit-learn.
+Experience: Created dashboards, cleaned datasets, analyzed business data, and built basic predictive models using scikit-learn.
+Education: BSc in Data Science.

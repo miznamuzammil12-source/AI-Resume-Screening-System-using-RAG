@@ -1,0 +1,5 @@
+Nimal Perera
+Software Engineer
+Skills: Python, JavaScript, React, Node.js, MySQL, REST API, Docker, GitHub Actions.
+Experience: Developed full-stack web applications, backend APIs, and database-driven systems. Basic experience with machine learning and data preprocessing.
+Education: BSc in Software Engineering.

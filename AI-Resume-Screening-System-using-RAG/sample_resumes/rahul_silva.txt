@@ -1,0 +1,5 @@
+Rahul Silva
+AI Engineer Intern
+Skills: Python, NLP, Transformers, HuggingFace, Sentence Transformers, FAISS, LangChain, Prompt Engineering, FastAPI.
+Experience: Built semantic search systems, chatbot prototypes, and text classification models. Familiar with retrieval-based AI systems and transformer models.
+Education: BSc in Computer Science.

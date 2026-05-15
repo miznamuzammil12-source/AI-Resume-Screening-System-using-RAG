@@ -1,0 +1,5 @@
+Ayesha Khan
+AI/ML Engineer
+Skills: Python, Machine Learning, Deep Learning, NLP, LangChain, RAG, FAISS, Flask, FastAPI, MongoDB, MySQL, Docker.
+Experience: Built document question answering systems, customer support chatbots, and machine learning classification models. Developed APIs using Flask and FastAPI. Worked with vector databases and HuggingFace embeddings.
+Education: BSc in Information Technology.
